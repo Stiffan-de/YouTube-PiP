@@ -5,9 +5,12 @@
 [![Platform](https://img.shields.io/badge/platform-Chrome%20%7C%20Edge%20%7C%20Firefox-lightgrey?style=flat-square)](https://github.com/Stiffan-de/YouTube-PiP)
 
 > Легкое и минималистичное расширение, которое добавляет удобные кнопки «Картинка в картинке» (PiP) и «Полный экран» прямо в плеер YouTube.
-🌐 **[Посмотреть сайт расширения](https://youtube-pip.youtube-pipplugins.workers.dev)**
+
 ---
 
+[![Скачать расширение](https://img.shields.io/badge/📥_Скачать-YouTube_PiP-red?style=for-the-badge)](https://youtube-pip.youtube-pipplugins.workers.dev)
+
+---
 ## Возможности
 
 - **Кнопка PiP** — выносит видео в мини-окно одним кликом.
