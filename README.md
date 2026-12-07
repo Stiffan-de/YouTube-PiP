@@ -7,10 +7,6 @@
 > Легкое и минималистичное расширение, которое добавляет удобные кнопки «Картинка в картинке» (PiP) и «Полный экран» прямо в плеер YouTube.
 
 ---
-
-[![Скачать расширение](https://img.shields.io/badge/📥_Скачать-YouTube_PiP-red?style=for-the-badge)](https://youtube-pip.youtube-pipplugins.workers.dev)
-
----
 ## Возможности
 
 - **Кнопка PiP** — выносит видео в мини-окно одним кликом.
@@ -26,7 +22,7 @@
 Так как расширение пока не в Chrome Web Store, установить его можно вручную (режим разработчика).
 
 ### 1. Скачать
-Перейди в раздел [Releases](https://github.com/Stiffan-de/YouTube-PiP/releases) и скачай последний `.zip` файл.
+Перейди в раздел [Releases](https://github.com/Stiffan-de/YouTube-PiP/releases) и скачай последний `.zip` файл или перейди на сайт для скачивания - [![Скачать расширение](https://img.shields.io/badge/📥_Скачать-YouTube_PiP-red?style=for-the-badge)](https://youtube-pip.youtube-pipplugins.workers.dev)
 
 ### 2. Распаковать
 Извлеки содержимое архива в любую удобную папку.
