@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube PiP Settings</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #202020;
+            color: #e0e0e0;
+            margin: 0;
+            padding: 16px;
+            width: 300px;
+        }
+        h3 {
+            margin-top: 0;
+            color: #fff;
+            font-size: 16px;
+            border-bottom: 1px solid #444;
+            padding-bottom: 8px;
+        }
+        .setting-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+            font-size: 14px;
+        }
+        .setting-row label {
+            cursor: pointer;
+        }
+        input[type="checkbox"] {
+            accent-color: #ff0000;
+            width: 16px;
+            height: 16px;
+            cursor: pointer;
+        }
+        select {
+            background-color: #333;
+            color: #fff;
+            border: 1px solid #555;
+            padding: 4px 8px;
+            border-radius: 4px;
+            outline: none;
+            cursor: pointer;
+        }
+        .hotkey-input {
+            background-color: #333;
+            color: #fff;
+            border: 1px solid #555;
+            padding: 4px 8px;
+            border-radius: 4px;
+            width: 60px;
+            text-align: center;
+            font-family: monospace;
+            cursor: pointer;
+            outline: none;
+        }
+        .hotkey-input:focus {
+            border-color: #ff0000;
+        }
+        .btn {
+            background-color: #ff0000;
+            color: #fff;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+            font-weight: bold;
+            transition: background 0.2s;
+            margin-top: 10px;
+        }
+        .btn:hover {
+            background-color: #cc0000;
+        }
+        .footer {
+            font-size: 11px;
+            color: #888;
+            text-align: center;
+            margin-top: 16px;
+        }
+    </style>
+</head>
+<body>
+
+    <h3>Настройки YouTube PiP</h3>
+
+    <div class="setting-row">
+        <label for="sameTab">Открывать ссылки в этой вкладке</label>
+        <input type="checkbox" id="sameTab">
+    </div>
+
+    <div class="setting-row">
+        <label for="autoPip">Авто-PiP при смене вкладки</label>
+        <input type="checkbox" id="autoPip">
+    </div>
+
+    <div class="setting-row">
+        <label for="doubleClick">Двойной клик по видео → PiP</label>
+        <input type="checkbox" id="doubleClick">
+    </div>
+
+    <div class="setting-row">
+        <label for="position">Позиция кнопки:</label>
+        <select id="position">
+            <option value="before-fullscreen">Перед Fullscreen</option>
+            <option value="after-fullscreen">После Fullscreen</option>
+            <option value="start">В начале</option>
+        </select>
+    </div>
+
+    <div class="setting-row">
+        <label>Хоткей PiP:</label>
+        <input type="text" id="hotkeyPip" class="hotkey-input" readonly placeholder="Alt+J">
+    </div>
+
+    <div class="setting-row">
+        <label>Хоткей Fullscreen:</label>
+        <input type="text" id="hotkeyFs" class="hotkey-input" readonly placeholder="Alt+K">
+    </div>
+
+    <button id="saveBtn" class="btn">Сохранить и применить</button>
+
+    <div class="footer">YouTube PiP Extension v3.0.0</div>
+
+    <script src="safe_logic.js"></script>
+</body>
+</html>
